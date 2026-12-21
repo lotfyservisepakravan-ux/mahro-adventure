@@ -77,8 +77,17 @@ define(['./workbox-b1bafff1'], (function (workbox) { 'use strict';
    * See https://goo.gl/S9QRab
    */
   workbox.precacheAndRoute([{
+    "url": "pwa-maskable-512x512.png",
+    "revision": null
+  }, {
+    "url": "pwa-512x512.png",
+    "revision": "a610cdcc6ba68f1dbf0f321ec3086160"
+  }, {
+    "url": "pwa-192x192.png",
+    "revision": "f4aa91a696a83139c553421506656e27"
+  }, {
     "url": "index.html",
-    "revision": "25191da03454487796bc42198de26db4"
+    "revision": "5968fbab5c052304b6ae0a01a69dc880"
   }, {
     "url": "icon.svg",
     "revision": "7fffc8fedb6fb8dd85ac43db62f1bd4a"
@@ -116,106 +125,106 @@ define(['./workbox-b1bafff1'], (function (workbox) { 'use strict';
     "url": "assets/workbox-window.prod.es5-Bd17z0YL.js",
     "revision": null
   }, {
-    "url": "assets/webAudioMainBus-BUTaH56w.js",
+    "url": "assets/webAudioMainBus-CESvjiWo.js",
     "revision": null
   }, {
-    "url": "assets/webAudioBus-B9cHxPhS.js",
+    "url": "assets/webAudioBus-CPff5EiW.js",
     "revision": null
   }, {
-    "url": "assets/volumetricLightingRenderVolume.vertex-C7PKXfYu.js",
+    "url": "assets/volumetricLightingRenderVolume.vertex-DU1HmWaU.js",
     "revision": null
   }, {
-    "url": "assets/volumetricLightingRenderVolume.vertex-B2FIHjK_.js",
+    "url": "assets/volumetricLightingRenderVolume.vertex-BmiQyNzq.js",
     "revision": null
   }, {
-    "url": "assets/volumetricLightingRenderVolume.fragment-CE1chrrZ.js",
+    "url": "assets/volumetricLightingRenderVolume.fragment-CcbkDR0U.js",
     "revision": null
   }, {
-    "url": "assets/volumetricLightingRenderVolume.fragment-Bd7g0MzN.js",
+    "url": "assets/volumetricLightingRenderVolume.fragment-BkSnV-5e.js",
     "revision": null
   }, {
-    "url": "assets/volumetricLightingBlendVolume.fragment-iAu1pcbk.js",
+    "url": "assets/volumetricLightingBlendVolume.fragment-Dou_qGd7.js",
     "revision": null
   }, {
-    "url": "assets/volumetricLightingBlendVolume.fragment-YluYGxkr.js",
+    "url": "assets/volumetricLightingBlendVolume.fragment-DU_0vWD6.js",
     "revision": null
   }, {
-    "url": "assets/tgaTextureLoader-CkFpbOOG.js",
+    "url": "assets/tgaTextureLoader-DAhkcDoT.js",
     "revision": null
   }, {
-    "url": "assets/textureProcessor.fragment-_Oc7sbjq.js",
+    "url": "assets/textureProcessor.fragment-DvXP3XkD.js",
     "revision": null
   }, {
-    "url": "assets/textureProcessor.fragment-C7a13K4I.js",
+    "url": "assets/textureProcessor.fragment-CCHaGn6v.js",
     "revision": null
   }, {
-    "url": "assets/textureMerger.fragment-cJGe4xaK.js",
+    "url": "assets/textureMerger.fragment-xUriV0oa.js",
     "revision": null
   }, {
-    "url": "assets/textureMerger.fragment-Cv3o21oY.js",
+    "url": "assets/textureMerger.fragment-BOIrsl4d.js",
     "revision": null
   }, {
-    "url": "assets/subSurfaceScattering.fragment-Tkg5W_HB.js",
+    "url": "assets/subSurfaceScattering.fragment-JByRQTSi.js",
     "revision": null
   }, {
-    "url": "assets/subSurfaceScattering.fragment-CfdtrzZf.js",
+    "url": "assets/subSurfaceScattering.fragment--DdCPrxg.js",
     "revision": null
   }, {
-    "url": "assets/selectionOutline.fragment-DXhwd93E.js",
+    "url": "assets/selectionOutline.fragment-pUEBUeC0.js",
     "revision": null
   }, {
-    "url": "assets/selectionOutline.fragment-CcmZX2Ie.js",
+    "url": "assets/selectionOutline.fragment-D0bmRjMs.js",
     "revision": null
   }, {
-    "url": "assets/selection.vertex-DXGs7zBZ.js",
+    "url": "assets/selection.vertex-DbCRb5-1.js",
     "revision": null
   }, {
-    "url": "assets/selection.vertex-Coatfi-1.js",
+    "url": "assets/selection.vertex-BYA1qQR-.js",
     "revision": null
   }, {
-    "url": "assets/selection.fragment-Bu71lviT.js",
+    "url": "assets/selection.fragment-LysgYJoj.js",
     "revision": null
   }, {
-    "url": "assets/selection.fragment-B6B8O7kw.js",
+    "url": "assets/selection.fragment-D3uqyxzx.js",
     "revision": null
   }, {
-    "url": "assets/screenSpaceCurvature.fragment-BSZgqhY-.js",
+    "url": "assets/screenSpaceCurvature.fragment-DZzVPAj4.js",
     "revision": null
   }, {
     "url": "assets/rolldown-runtime-BLXQ4ufn.js",
     "revision": null
   }, {
-    "url": "assets/pbrMaterialLoadingAdapter-C0s0g5SI.js",
+    "url": "assets/pbrMaterialLoadingAdapter-hnKm8Oic.js",
     "revision": null
   }, {
-    "url": "assets/openpbrMaterialLoadingAdapter-BDmboerm.js",
+    "url": "assets/openpbrMaterialLoadingAdapter-DAES5OL0.js",
     "revision": null
   }, {
-    "url": "assets/oitFinalSimpleBlend.fragment-BooJIlRk.js",
+    "url": "assets/oitFinalSimpleBlend.fragment-_HUmzgUN.js",
     "revision": null
   }, {
-    "url": "assets/oitFinalSimpleBlend.fragment-BgAbsmB5.js",
+    "url": "assets/oitFinalSimpleBlend.fragment-S0-B4GUN.js",
     "revision": null
   }, {
-    "url": "assets/noise.fragment-nGvhVe1x.js",
+    "url": "assets/noise.fragment-Dz0hbsnG.js",
     "revision": null
   }, {
-    "url": "assets/noise.fragment-DpBXcpvX.js",
+    "url": "assets/noise.fragment-94a4yH47.js",
     "revision": null
   }, {
-    "url": "assets/meshBlending.fragment-Dge37jYi.js",
+    "url": "assets/meshBlending.fragment-DcCZVLYr.js",
     "revision": null
   }, {
-    "url": "assets/meshBlending.fragment-CR8dl73S.js",
+    "url": "assets/meshBlending.fragment-D0VPPCz6.js",
     "revision": null
   }, {
     "url": "assets/mesh.vertexData.functions-CD4JOR2q.js",
     "revision": null
   }, {
-    "url": "assets/lod3D.fragment-Dhrr4Brx.js",
+    "url": "assets/lod3D.fragment-BR7cedXF.js",
     "revision": null
   }, {
-    "url": "assets/lod3D.fragment-B1S5RZi5.js",
+    "url": "assets/lod3D.fragment-BIVLIvoA.js",
     "revision": null
   }, {
     "url": "assets/land_wonder_forest_1797239705387-BA7Na2rV.jpg",
@@ -236,112 +245,112 @@ define(['./workbox-b1bafff1'], (function (workbox) { 'use strict';
     "url": "assets/land_adventure_realm_1797239704172-Dn3lwANV.jpg",
     "revision": null
   }, {
-    "url": "assets/ktxTextureLoader-o6IIt05j.js",
-    "revision": null
-  }, {
-    "url": "assets/index-Cd63CDLb.js",
+    "url": "assets/ktxTextureLoader-1KnoZJeQ.js",
     "revision": null
   }, {
     "url": "assets/index-C9n-Xzo5.css",
     "revision": null
   }, {
-    "url": "assets/iblCopyVoxelBufferToGrid.compute-CXmLa7Bb.js",
+    "url": "assets/index-B0A0ajsr.js",
     "revision": null
   }, {
-    "url": "assets/hdrTextureLoader-CAtlILCV.js",
+    "url": "assets/iblCopyVoxelBufferToGrid.compute-Dejl0l6g.js",
     "revision": null
   }, {
-    "url": "assets/gsSortScatter.compute-KOCAS8FH.js",
+    "url": "assets/hdrTextureLoader-CW4GOVfS.js",
     "revision": null
   }, {
-    "url": "assets/gsSortScanSums.compute-I-F7hrUS.js",
+    "url": "assets/gsSortScatter.compute-86KVis-2.js",
     "revision": null
   }, {
-    "url": "assets/gsSortScanLocal.compute-87o0bWZo.js",
+    "url": "assets/gsSortScanSums.compute-DUenQzvz.js",
     "revision": null
   }, {
-    "url": "assets/gsSortOutput.compute-CmBmiwDz.js",
+    "url": "assets/gsSortScanLocal.compute-BJ-Op0D5.js",
     "revision": null
   }, {
-    "url": "assets/gsSortKeys.compute-CCul_FU7.js",
+    "url": "assets/gsSortOutput.compute-BhI0EFBA.js",
     "revision": null
   }, {
-    "url": "assets/gsSortCount.compute-CJTwwyVA.js",
+    "url": "assets/gsSortKeys.compute-liksczwX.js",
     "revision": null
   }, {
-    "url": "assets/gpuRenderParticles.vertex-Ci9qaLbB.js",
+    "url": "assets/gsSortCount.compute-DjUfb1pX.js",
     "revision": null
   }, {
-    "url": "assets/gpuRenderParticles.fragment-CAQPXKhR.js",
+    "url": "assets/gpuRenderParticles.vertex-Dga9Qmdj.js",
     "revision": null
   }, {
-    "url": "assets/gaussianSplattingVoxel.vertex-EaekSRhk.js",
+    "url": "assets/gpuRenderParticles.fragment-AhFSIrk0.js",
     "revision": null
   }, {
-    "url": "assets/gaussianSplattingVoxel.vertex-CwEW9P81.js",
+    "url": "assets/gaussianSplattingVoxel.vertex-DwK30COU.js",
     "revision": null
   }, {
-    "url": "assets/gaussianSplattingVoxel.fragment-Cm8IgI3E.js",
+    "url": "assets/gaussianSplattingVoxel.vertex-Bi6hz97_.js",
     "revision": null
   }, {
-    "url": "assets/gaussianSplattingVoxel.fragment-CZAl4fwX.js",
+    "url": "assets/gaussianSplattingVoxel.fragment-DgSu-ER6.js",
     "revision": null
   }, {
-    "url": "assets/gaussianSplatting.vertex-DRFk1lW7.js",
+    "url": "assets/gaussianSplattingVoxel.fragment-CMnvizgO.js",
     "revision": null
   }, {
-    "url": "assets/gaussianSplatting.vertex-Cznd7qMU.js",
+    "url": "assets/gaussianSplatting.vertex-DE9tL18l.js",
     "revision": null
   }, {
-    "url": "assets/gaussianSplatting.fragment-DhsBx5Mi.js",
+    "url": "assets/gaussianSplatting.vertex-B7dMneMJ.js",
     "revision": null
   }, {
-    "url": "assets/gaussianSplatting.fragment-BmcPgJjW.js",
+    "url": "assets/gaussianSplatting.fragment-DHnuaPfq.js",
     "revision": null
   }, {
-    "url": "assets/flowGraphUnsupportedInteractivityBlock-CFJduVUa.js",
+    "url": "assets/gaussianSplatting.fragment-BlqSQwAV.js",
     "revision": null
   }, {
-    "url": "assets/flowGraphPointerUpEventBlock.pure-CoJOFffO.js",
+    "url": "assets/flowGraphUnsupportedInteractivityBlock-BeiEYD2N.js",
     "revision": null
   }, {
-    "url": "assets/flowGraphPointerMoveEventBlock.pure-xgGjDBdr.js",
+    "url": "assets/flowGraphPointerUpEventBlock.pure-NZJDQE9O.js",
     "revision": null
   }, {
-    "url": "assets/flowGraphPointerDownEventBlock.pure-BoL6YWmH.js",
+    "url": "assets/flowGraphPointerMoveEventBlock.pure-BUUAeP-6.js",
     "revision": null
   }, {
-    "url": "assets/flowGraphObjectReferenceBlock-BcMUkNa8.js",
+    "url": "assets/flowGraphPointerDownEventBlock.pure-DAWCSpYW.js",
     "revision": null
   }, {
-    "url": "assets/flowGraphGLTFDataProvider-nFRhP8dL.js",
+    "url": "assets/flowGraphObjectReferenceBlock-BMFW5ICG.js",
     "revision": null
   }, {
-    "url": "assets/flowGraphEventReferenceBlock-Cp5s_bWb.js",
+    "url": "assets/flowGraphGLTFDataProvider-ThzgLRDQ.js",
     "revision": null
   }, {
-    "url": "assets/flowGraphDelayReferenceBlock-UVAzW9UG.js",
+    "url": "assets/flowGraphEventReferenceBlock-C9j07hxr.js",
     "revision": null
   }, {
-    "url": "assets/flowGraphDebugBlock.pure-Bw0VOzVr.js",
+    "url": "assets/flowGraphDelayReferenceBlock-Cwn6kXbb.js",
     "revision": null
   }, {
-    "url": "assets/flowGraphCodeExecutionBlock-CZfqUgC6.js",
+    "url": "assets/flowGraphDebugBlock.pure-CVxvk4tO.js",
     "revision": null
   }, {
-    "url": "assets/envTextureLoader-D7zZW4jE.js",
+    "url": "assets/flowGraphCodeExecutionBlock-COPi5PYc.js",
     "revision": null
   }, {
-    "url": "assets/ddsTextureLoader-DYWuTMaf.js",
+    "url": "assets/envTextureLoader-fpj1VXP-.js",
     "revision": null
   }, {
-    "url": "assets/dds.pure-D1okOd83.js",
+    "url": "assets/ddsTextureLoader-B71uj43s.js",
     "revision": null
   }, {
-    "url": "assets/basisTextureLoader-CpFB8_9O.js",
+    "url": "assets/dds.pure-BpISRqeZ.js",
     "revision": null
   }, {
-    "url": "assets/abstractAudioBus-Scens7i6.js",
+    "url": "assets/basisTextureLoader-GGug0B39.js",
+    "revision": null
+  }, {
+    "url": "assets/abstractAudioBus-CciNDuIf.js",
     "revision": null
   }, {
     "url": "assets/characters/mahro-official-reference.png",
@@ -350,21 +359,12 @@ define(['./workbox-b1bafff1'], (function (workbox) { 'use strict';
     "url": "assets/aistudio/file_0000000035ec8210b3a61ec8c0751c16_d335a0dc.png",
     "revision": "c23e47d3ea023c204f2b9ee1fe85bec5"
   }, {
-    "url": "pwa-192x192.png",
-    "revision": "f4aa91a696a83139c553421506656e27"
-  }, {
-    "url": "pwa-512x512.png",
-    "revision": "a610cdcc6ba68f1dbf0f321ec3086160"
-  }, {
-    "url": "pwa-maskable-512x512.png",
-    "revision": "1406d8419c287fee956f1939100518d9"
-  }, {
     "url": "manifest.webmanifest",
-    "revision": "68e08384e415ec27557be2e16a7ea3e3"
+    "revision": "9e2cc6d8c0f4ab84e204790cdcc35ba1"
   }], {});
   workbox.cleanupOutdatedCaches();
-  workbox.registerRoute(new workbox.NavigationRoute(workbox.createHandlerBoundToURL("/index.html"), {
-    denylist: [/^\/models\//, /^\/assets\//, /^\/src\/assets\//, /^\/api\//, /^\/mahro-final-production\.zip$/]
+  workbox.registerRoute(new workbox.NavigationRoute(workbox.createHandlerBoundToURL("index.html"), {
+    denylist: [/\/models\//, /\/assets\//, /\/src\/assets\//, /\/api\//, /\.zip$/]
   }));
   workbox.registerRoute(/^https:\/\/fonts\.googleapis\.com\/.*/i, new workbox.CacheFirst({
     "cacheName": "google-fonts-cache",
